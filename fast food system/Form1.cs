@@ -6,5 +6,10 @@ namespace fast_food_system
         {
             InitializeComponent();
         }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
